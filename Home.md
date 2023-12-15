@@ -1,1 +1,5 @@
-Welcome to the wiki wiki!
+## Poppin' 졸업작품 Wiki
+
+안녕하세요, 졸업작품 5분반7조 Poppin'입니다.
+
+Wiki에서는 졸업작품 진행기간동안 있었던 회의와 결정사항들을 정리하고 있습니다.
