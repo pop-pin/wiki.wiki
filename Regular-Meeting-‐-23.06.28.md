@@ -1,6 +1,6 @@
 @Yany Choi - 현재 도메인
 
-
+```java
 @Entity @Getter @Setter
 public class Location {
 
@@ -66,6 +66,7 @@ public class User {
     @Enumerated(EnumType.STRING)
     private UserRole userRole;
 }
+```
 도메인을 현재 크게 4가지로 나눠놨어요.
 
 User : 유저 정보, 회원가입, 추후 사장님 계정, 어드민 계정 관리
