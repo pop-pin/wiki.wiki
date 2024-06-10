@@ -1,4 +1,4 @@
-## Poppin' 졸업작품 Wiki
+## POPPIN Wiki
 
 안녕하세요, 졸업작품 5분반7조 Poppin'입니다.
 
